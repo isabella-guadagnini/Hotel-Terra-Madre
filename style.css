@@ -1,0 +1,305 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #0f4c5c;
+}
+.topo{
+    width: 100%;
+    height: 24%;
+    background-color: #012b35;
+    font-family: 'Lora', serif;
+    color: white;
+    display: flex;
+    position: fixed;
+}
+
+.logo{
+    height: 60%;
+    width: auto;
+    margin: 20px;
+}
+
+nav{
+    width: 60%;
+    margin: 30px;
+    display: flex;   
+    justify-content: space-around;
+    font-size: 140%;
+    border: 0px solid black;
+    align-items: center;
+    margin-left: 280px;
+    list-style-type: none; /*tirar tópicos*/
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+a:hover{
+    color: rgb(167, 167, 201);
+}
+
+.banner{
+    width: 100%;
+    height: auto;
+    margin-top: 150px;
+}
+
+.titulo{
+    color: white;
+    text-align: center;
+    font-size: 160%;
+    margin-top: 120px;
+}
+
+section{
+    margin-top: 50px;
+}
+
+.centro{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 4%;
+}
+
+figcaption{
+    color: white;
+    margin-top: 1px;
+    font-size: 20px;
+}
+
+.rodape{
+    width: 100%;
+    height: auto;
+    color: white;
+    background-color: #012b35;
+    text-align: center;
+    padding: 20px;
+    font-size: 25px;
+    box-sizing: border-box; /* Inclui padding e border na largura total */
+    position: absolute;
+}
+
+.zap{
+    width: 50px;
+    height: auto;
+}
+
+.local{
+    width: auto;
+    height: 40px;
+    margin-top: 25px;
+    margin-right: 10px;
+    justify-content: center;
+}
+
+.endereço{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+.suite{
+    width: 20%;
+    height: auto;
+    background-color: #4d9cae;
+    display: block;
+    margin-bottom: 70px;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px;
+    font-size: 17px;
+}
+
+.quarto{
+    width: 95%;
+    height: auto;
+}
+
+
+
+/*RESPONSIVIDADE TABLETE*/
+@media (max-width: 1100px) {
+    
+.topo{
+    width: 100%;
+    height: auto;
+}
+
+.logo{
+    height: 70px;
+    width: auto;
+    margin: 10px;
+}
+
+nav{
+    width: 60%;
+    margin: 20px;
+    font-size: 17px;
+    margin-left: 100px;
+}
+
+.banner{
+    width: 100%;
+    height: auto;
+    margin-top: 90px;
+}
+
+.titulo{
+    font-size: 20px;
+    margin-top: 50px;
+}
+
+section{
+    margin-top: 50px;
+}
+
+.centro{
+    gap: 1px;
+    flex-wrap: wrap;
+}
+
+figcaption{
+    margin-top: 1px;
+    font-size: 17px;
+}
+
+.suite{
+    width: 300px;
+    height: auto;
+    background-color: #4d9cae;
+    display: block;
+    margin-bottom: 70px;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px;
+    font-size: 17px;
+}
+
+.quarto{
+    width: 95%;
+    height: auto;
+}
+
+.vantagens{
+    width: 150px;
+    height: auto;
+}
+
+.rodape{
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    font-size: 21px;
+}
+
+.zap{
+    width: 30px;
+    height: auto;
+}
+
+.local{
+    width: auto;
+    height: 20px;
+    margin-top: 30px;
+    margin-right: 10px;
+}
+
+.reserva{
+    font-size: 25px;
+}
+}
+
+/*RESPONSIVIDADE CELULAR*/
+
+@media (max-width: 768px) {
+    .topo{
+    width: 100%;
+    height: auto;
+}
+
+.logo{
+    height: 60px;
+    width: auto;
+    margin: 10px;
+}
+
+nav{
+    width: 60%;
+    margin: 30px;
+    font-size: 13px;
+    margin-left: 10px;
+}
+
+.banner{
+    width: 100%;
+    height: auto;
+    margin-top: 80px;
+}
+
+.titulo{
+    font-size: 18px;
+    margin-top: 50px;
+}
+
+section{
+    margin-top: 50px;
+}
+
+.centro{
+    gap: 1px;
+    flex-wrap: wrap;
+}
+
+figcaption{
+    margin-top: 1px;
+    font-size: 17px;
+}
+
+.suite{
+    width: 300px;
+    height: auto;
+    background-color: #4d9cae;
+    display: block;
+    margin-bottom: 70px;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px;
+    font-size: 17px;
+}
+
+.quarto{
+    width: 95%;
+    height: auto;
+}
+
+.vantagens{
+    width: 130px;
+    height: auto;
+}
+
+.rodape{
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    font-size: 21px;
+}
+
+.zap{
+    width: 30px;
+    height: auto;
+}
+
+.local{
+    width: auto;
+    height: 20px;
+    margin-top: 30px;
+    margin-right: 10px;
+}
+
+.reserva{
+    font-size: 25px;
+}
+}
